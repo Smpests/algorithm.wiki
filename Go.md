@@ -14,6 +14,8 @@
 
 ### 测试
 
+- 测试文件命名：被测试的文件名_test.go
+- 测试函数命名：TestXxx，Xxx是被测试的函数名称，首字母大写
 - 测试依赖包：[testing](https://pkg.go.dev/testing)以及[github.com/stretchr/testify](https://pkg.go.dev/github.com/stretchr/testify/assert)
 - 测试参考代码：单元测试使用*testing.T，基准测试(性能)使用*testing.B(B指Benchmark)
 - 执行测试（自动查找执行目录下test文件）：go test
