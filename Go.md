@@ -1,6 +1,6 @@
 ## Go初级手册
 
-### 基础操作
+### 常用命令
 
 - 生成go.mod文件：go mod init example.com/package
 - 生成go.sum文件：go mod verify
@@ -17,7 +17,8 @@
 
   > 用于slice，例如append(sliceA, sliceB...)等同于将sliceB中的元素一个个写入append
 
-- 泛型：参考
+- 泛型：[参考代码](https://github.com/Smpests/algorithm/blob/main/go/common/sort.go)
+  > 在内置sort包中实现的泛型是基于interface的，为可排序的内置类型为基础类型重新定义新类型实现统一的接口。
 
 ### 常见操作
 
