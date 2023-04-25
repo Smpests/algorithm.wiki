@@ -42,6 +42,15 @@ data, err := json.Marshal(p)
 var alice Person
 err = json.Unmarshal(data, &alice)
 ```
+- 按匿名函数排序
+```
+sort.Slice(slice, func(i, j int) bool {})
+```
+- 按倒序排序
+```
+// Reverse源码实际上是覆盖了sort.Interface默认的Less函数（见下方sort.Ints的解读），取相反
+sort.Sort(sort.Reverse(slice sort.Interface))
+```
 
 ### 测试
 
