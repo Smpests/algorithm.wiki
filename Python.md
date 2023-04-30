@@ -55,3 +55,19 @@ if __name__ == '__main__':
  > 获取更多执行细节：`python -m unittest -v test_module`
 
  > 自动搜索测试：`python -m unittest`
+
+### 协程
+- gevent协程池
+```
+# windows使用gevent需要开启File->Settings->Python Debugger->Gevent Compatible
+# 注意：测试非gevent的模块需要关闭，否则debug断点失效
+import gevent.monkey
+import gevent.pool
+
+gevent.monkey.patch_all()  # 需在其余协程代码前执行，否则仍然是同步执行
+pool = gevent.pool.Pool(100)
+for i in range(task_count):  # 并发数量
+    pool.spawn(coroutine_task, i)  添加任务进协程池i是task的参数，多个参数用元组
+    # result = pool.spawn(coroutine_task, i)  # 若需要返回值
+pool.join()  # 等待所有协程执行完毕
+```
