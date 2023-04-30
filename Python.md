@@ -57,6 +57,7 @@ if __name__ == '__main__':
  > 自动搜索测试：`python -m unittest`
 
 ### 协程
+- python内置asyncio：[生产者/消费者模式参考实现](https://github.com/Smpests/astock/blob/master/tests/test_asyncio.py)
 - gevent协程池
 ```
 # windows使用gevent需要开启File->Settings->Python Debugger->Gevent Compatible
