@@ -71,3 +71,16 @@ for i in range(task_count):  # 并发数量
     # result = pool.spawn(coroutine_task, i)  # 若需要返回值
 pool.join()  # 等待所有协程执行完毕
 ```
+- gevent锁
+```
+from gevent.lock import Semaphore
+
+sem = Semaphore()
+# 加锁
+sem.acquire()
+# 解锁
+sem.release()
+# 通过with可自动加解锁
+with sem:
+    # do something
+```
