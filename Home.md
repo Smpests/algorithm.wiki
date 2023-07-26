@@ -6,3 +6,5 @@
 [Java](https://github.com/Smpests/algorithm/wiki/Java)
 
 [Python](https://github.com/Smpests/algorithm/wiki/Python)
+
+[ML](https://github.com/Smpests/algorithm/wiki/ML)
