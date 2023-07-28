@@ -2,3 +2,7 @@
 ### RNN(循环神经网络)
 - [一文搞懂RNN（循环神经网络）基础篇](https://zhuanlan.zhihu.com/p/30844905)
 ![RNN](https://picx.zhimg.com/v2-9e50e23bd3dff0d91b0198d0e6b6429a_r.jpg?source=172ae18b)
+- 反向传播算法（Back Propagation）。
+### 术语解释
+- 梯度：向量，用于指明在函数的某一点，沿着哪个方向函数值上升/下降最快，该向量的模表名变化速度/程度的大小。Tips:当下的最佳选择、最佳前进方向；对每个自变量求偏导得到的向量；用于更新参数；
+- 
