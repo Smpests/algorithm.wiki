@@ -1,10 +1,16 @@
-## Transformer
+## [Transformer](https://zhuanlan.zhihu.com/p/97448796)
 ### RNN(循环神经网络)
 - [一文搞懂RNN（循环神经网络）基础篇](https://zhuanlan.zhihu.com/p/30844905)
 ![RNN](https://picx.zhimg.com/v2-9e50e23bd3dff0d91b0198d0e6b6429a_r.jpg?source=172ae18b)
 - [反向传播算法](https://zhuanlan.zhihu.com/p/40378224)（Back Propagation）。
 > Tips:
 1.梯度下降的一种实现；
+- [seq2seq](https://finthon.com/keras-nlp3/)
+> Tips:
+序列到序列任务
+- [注意力机制](https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/)
+> Tips:
+
 ### 术语解释
 - 梯度：向量，用于指明在函数的某一点，沿着哪个方向函数值上升/下降最快，该向量的模表名变化速度/程度的大小。
 > Tips:
