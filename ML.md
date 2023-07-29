@@ -9,7 +9,7 @@
 > Tips:
 序列到序列任务
 - [注意力机制](https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/)
-> Tips:
+> Tips:一种用于计算输入的多个特征对某个输出的影响权重的方法。按注意力字面理解，就是将注意力放到权重更高的特征上来优化输出。
 
 ### 术语解释
 - 梯度：向量，用于指明在函数的某一点，沿着哪个方向函数值上升/下降最快，该向量的模表名变化速度/程度的大小。
